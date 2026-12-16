@@ -28,7 +28,7 @@ Prices only download with a personal key. Ask Batlin for one. Keep it to yoursel
 | `/fah` | Open or close the Forever AH window |
 | `/fah scale 90` | Window size in percent, 50 to 150 (default 80) |
 
-- **Tooltips** show the lowest price at each auction house, and disenchant value for gear.
+- **Tooltips** show the lowest price at each auction house, and disenchant value for gear. Hold **Shift** for the price of the whole stack.
 - **Scan AH** (at the auction house) reads every current auction for up-to-the-minute prices.
 - In a **profession window**, each recipe shows material cost, sale price and profit. **Search AH** looks up live prices and puts the materials on the Buy tab.
 
